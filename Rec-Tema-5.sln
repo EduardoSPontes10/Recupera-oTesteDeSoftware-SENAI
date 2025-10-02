@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Rec-Tema-5", "Rec-Tema-5\Rec-Tema-5.csproj", "{E3D333AE-7459-4651-A75A-639B4F4A8C0D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rec-Tema-5Test", "Rec-Tema-5Test\Rec-Tema-5Test.csproj", "{D55637AE-0470-4C84-B062-BD12723F0658}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E3D333AE-7459-4651-A75A-639B4F4A8C0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E3D333AE-7459-4651-A75A-639B4F4A8C0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E3D333AE-7459-4651-A75A-639B4F4A8C0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E3D333AE-7459-4651-A75A-639B4F4A8C0D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D55637AE-0470-4C84-B062-BD12723F0658}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D55637AE-0470-4C84-B062-BD12723F0658}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D55637AE-0470-4C84-B062-BD12723F0658}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D55637AE-0470-4C84-B062-BD12723F0658}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {535B5637-3427-4479-A45D-784C0392030D}
+	EndGlobalSection
+EndGlobal
